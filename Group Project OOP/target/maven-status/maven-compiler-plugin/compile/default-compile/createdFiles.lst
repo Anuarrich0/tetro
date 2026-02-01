@@ -1,0 +1,10 @@
+game\ConsoleColors.class
+game\Tetromino.class
+game\GameEngine.class
+ui\MenuSystem.class
+game\TetrominoFactory.class
+game\ShapeType.class
+game\Board.class
+ui\InputValidator.class
+database\DBManager.class
+main\Main.class
